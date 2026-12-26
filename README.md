@@ -9,31 +9,23 @@ My personal Firefox setup based on [Downtown UI](https://github.com/oviung/DownT
 
 ### Requirements
 
-* Firefox **147 ESR or newer**
-* Firefox **Vertical Tabs OFF** (Sidebery replaces them)
-* Download SushiFox files from **[Releases](https://github.com/MoreSushi/SushiFox/releases)** or source
+* Firefox **162 or newer**
+* Sidebery - [Addon page](https://addons.mozilla.org/firefox/addon/sidebery/) | [Github Release](https://github.com/mbnuqw/sidebery/releases)
 
 
 ### 1 — Enable Custom CSS Support
 
-Go to `about:config` (in the URL bar) and set:
+- Disable vertical tabs if they are enabled
+- Go to `about:config` (in the URL bar) and set:
 
 ```
 widget.windows.mica.popups → 0 (Windows only)
 widget.gtk.ignore-bogus-leave-notify → 1 (Linux only)
 toolkit.legacyUserProfileCustomizations.stylesheets → true
 sidebar.revamp → false
-browser.nova.enabled → false
-browser.newtabpage.activity-stream.nova.enabled → false
 ```
 
-
-### 2 — Install Sidebery
-
-Install: [Addon page](https://addons.mozilla.org/firefox/addon/sidebery/) | [Github Release](https://github.com/mbnuqw/sidebery/releases)
-
-
-### 3 — Copy Chrome Folder
+### 2 — Copy Chrome Folder
 
 * Go to `about:profiles`
 * Find **"This is the profile in use"**
@@ -41,8 +33,7 @@ Install: [Addon page](https://addons.mozilla.org/firefox/addon/sidebery/) | [Git
 * Paste the SushiFox **chrome** folder inside
 * Restart Firefox
 
-
-### 4 — Import Sidebery Config
+### 3 — Import Sidebery Config
 
 * Open Sidebery → **Settings**
 * Scroll down to help → **Import adddon data**
