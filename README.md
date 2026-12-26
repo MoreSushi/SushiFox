@@ -1,5 +1,5 @@
 # SushiFox
-My personal Firefox setup based on [Downtown UI](https://github.com/oviung/DownToneUI-Firefox) with custom CSS, Sidebery layout, extensions, and UI tweaks.
+My personal Firefox setup based on [Downtown UI](https://github.com/oviung/DownToneUI-Firefox) with custom CSS, Sidebery layout, and UI tweaks.
 
 ![Preview of my Firefox](https://github.com/MoreSushi/SushiFox/blob/091450564a0d6a73503f964d9f55e5527c5eef45/Demo/demo.gif)
 
